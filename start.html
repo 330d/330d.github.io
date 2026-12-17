@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>undo's repo</title>
+<title>repo</title>
 <style>
 html,body{
   margin:0;
@@ -43,15 +43,38 @@ nav{
   text-shadow:0 1px 0 #000;
 }
 
-.cydia-button{
+.nav-actions{
   position:absolute;
   right:10px;
   top:8px;
   height:44px;
+}
+
+.nav-link{
+  display:inline-block;
+  vertical-align:top;
+  line-height:44px;
+  margin-right:15px;
+  color:#e0e0e0;
+  font-size:16px;
+  font-weight:600;
+  text-decoration:none;
+  text-shadow:0 -1px 0 rgba(0,0,0,0.6);
+  white-space:nowrap;
+}
+.nav-link:hover{
+  color:#fff;
+  text-decoration:underline;
+}
+
+.cydia-button{
+  position:relative;
+  height:44px;
   line-height:44px;
   font-size:16px;
   padding:0 16px;
-  display:block;
+  display:inline-block;
+  vertical-align:top;
   background:-webkit-gradient(linear,left top,left bottom,from(#b27b47),to(#8b5e2e));
   border:1px solid #5c3a1d;
   border-radius:10px;
@@ -78,15 +101,22 @@ nav{
       justify-content:space-between;
       align-items:center;
     }
+    .nav-actions{
+      position:static;
+      height:auto;
+      display:flex;
+      align-items:center;
+    }
+    .nav-link{
+      line-height:normal;
+      margin-right:15px;
+      transition:color .15s ease;
+    }
     .cydia-button{
-      position:relative;
-      top:auto;
-      right:auto;
       height:auto;
       line-height:normal;
       font-size:16px;
       padding:6px 16px;
-      display:inline-block;
       transition:transform .15s ease, box-shadow .25s ease;
     }
     .cydia-button:hover{
@@ -113,6 +143,8 @@ p{color:#d0d0d0;font-size:17px;line-height:1.5em;}
   .container{margin:80px 10px 40px 10px;padding:25px 15px;}
   h1{font-size:24px;}
   p{font-size:16px;}
+  .nav-link{margin-right:10px;font-size:14px;}
+  .cydia-button{padding:0 12px;font-size:14px;}
 }
 
 @media screen and (max-device-width:1024px){
@@ -127,8 +159,12 @@ p{color:#d0d0d0;font-size:17px;line-height:1.5em;}
 
 <nav>
   <div class="nav-inner">
-    <div class="brand">undo's repo</div>
-    <a href="cydia://url/http://330d.github.io" class="cydia-button">Add to Cydia</a>
+    <div class="brand">repo</div>
+    <div class="nav-actions">
+	  <a href="beeg.mobileconfig" class="nav-link">ios5+ cert</a>
+      <a href="beeg.unsigned.mobileconfig" class="nav-link">unsigned cert</a>
+      <a href="cydia://url/http://330d.github.io" class="cydia-button">Add to Cydia</a>
+    </div>
   </div>
 </nav>
 
